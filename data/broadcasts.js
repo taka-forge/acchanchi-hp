@@ -1,20 +1,8 @@
 // 放映予定（自動で作成：tools/broadcasts/build.py）。手で書き換えない
 // 手で足したい試合は tools/broadcasts/manual.json に書く
 const BROADCASTS = {
-  "generated": "2026-11-30T11:46+09:00",
+  "generated": "2026-12-03T01:51+09:00",
   "items": [
-    {
-      "date": "2026-12-01",
-      "time": "19:00",
-      "sport": "サッカー",
-      "league": "ACLエリート 第6節",
-      "match": "柏レイソル vs コンアン・ハノイ",
-      "tags": [
-        "DAZN"
-      ],
-      "mode": "open",
-      "note": ""
-    },
     {
       "date": "2026-12-03",
       "time": "19:00",
