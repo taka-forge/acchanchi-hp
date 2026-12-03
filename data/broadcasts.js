@@ -1,20 +1,8 @@
 // 放映予定（自動で作成：tools/broadcasts/build.py）。手で書き換えない
 // 手で足したい試合は tools/broadcasts/manual.json に書く
 const BROADCASTS = {
-  "generated": "2026-12-03T01:51+09:00",
+  "generated": "2026-12-04T06:02+09:00",
   "items": [
-    {
-      "date": "2026-12-03",
-      "time": "19:00",
-      "sport": "サッカー",
-      "league": "ACL2 第6節",
-      "match": "町田 vs TAR",
-      "tags": [
-        "DAZN"
-      ],
-      "mode": "open",
-      "note": ""
-    },
     {
       "date": "2026-12-04",
       "time": "18:30",
@@ -62,6 +50,18 @@ const BROADCASTS = {
       ],
       "mode": "open",
       "note": "17:00の開店から"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "sport": "サッカー",
+      "league": "J1 ラウンド16",
+      "match": "柏レイソル vs 岡山",
+      "tags": [
+        "DAZN"
+      ],
+      "mode": "reserve",
+      "note": ""
     }
   ]
 };
