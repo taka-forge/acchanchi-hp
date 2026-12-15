@@ -1,7 +1,7 @@
 // 放映予定（自動で作成：tools/broadcasts/build.py）。手で書き換えない
 // 手で足したい試合は tools/broadcasts/manual.json に書く
 const BROADCASTS = {
-  "generated": "2026-12-14T18:33+09:00",
+  "generated": "2026-12-16T00:29+09:00",
   "items": [
     {
       "date": "2026-12-16",
@@ -50,6 +50,16 @@ const BROADCASTS = {
       ],
       "mode": "open",
       "note": "17:00の開店から"
+    },
+    {
+      "date": "2026-12-30",
+      "time": null,
+      "sport": "サッカー",
+      "league": "日本代表 キリンチャレンジカップ",
+      "match": "日本 vs 未定",
+      "tags": [],
+      "mode": "reserve",
+      "note": "時刻は決まりしだい"
     }
   ]
 };
