@@ -1,20 +1,8 @@
 // 放映予定（自動で作成：tools/broadcasts/build.py）。手で書き換えない
 // 手で足したい試合は tools/broadcasts/manual.json に書く
 const BROADCASTS = {
-  "generated": "2026-12-16T00:29+09:00",
+  "generated": "2026-12-17T10:49+09:00",
   "items": [
-    {
-      "date": "2026-12-16",
-      "time": "19:00",
-      "sport": "サッカー",
-      "league": "J1 第16節",
-      "match": "Ｇ大阪 vs 柏レイソル",
-      "tags": [
-        "DAZN"
-      ],
-      "mode": "reserve",
-      "note": ""
-    },
     {
       "date": "2026-12-19",
       "time": "13:00",
@@ -50,6 +38,18 @@ const BROADCASTS = {
       ],
       "mode": "open",
       "note": "17:00の開店から"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:30",
+      "sport": "サッカー",
+      "league": "J1 準々決勝",
+      "match": "町田 vs 柏レイソル",
+      "tags": [
+        "DAZN"
+      ],
+      "mode": "reserve",
+      "note": ""
     },
     {
       "date": "2026-12-30",
